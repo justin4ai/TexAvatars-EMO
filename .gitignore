@@ -1,0 +1,6 @@
+*.pth
+__pycache__
+*.tar
+*.t7
+repos
+snapshots

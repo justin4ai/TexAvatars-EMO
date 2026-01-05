@@ -15,7 +15,8 @@ Before following the instruction, please clone this repository to get the minima
 
 ```bash
 # Instead of EMOPortraits,
-git clone https://github.com/justin4ai/EMOPortraits-embedding.git 
+git clone https://github.com/justin4ai/TexAvatars-EMO.git 
+cd TexAvatars-EMO
 ```
 
 #### 2. Refactored folder structure
